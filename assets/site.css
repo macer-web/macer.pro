@@ -14,6 +14,11 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-h
 .links{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:550}
 .links a{padding-block:10px}
 .links a:hover{color:var(--blue)}.links a[aria-current]{color:var(--blue)}
+/* Showcase ist der einzige Link, der die Seite verlaesst. Ab 761px gefuellte
+   Pille statt Textlink; mobil entfaellt sie, weil die Navigation dort bei
+   360px nur 316px Platz hat. Die aria-current-Farbe wird ueberschrieben,
+   sonst waere blau auf dunkel unlesbar. */
+@media(min-width:761px){.links a.nav-cta{background:var(--ink);color:#fff;border-radius:20px;padding:9px 16px}.links a.nav-cta:hover,.links a.nav-cta[aria-current]{background:#1b3d55;color:#fff}}
 .lang{border:1px solid var(--line);background:#fff;border-radius:20px;padding:5px 12px;color:var(--blue);min-height:44px;min-width:50px;font-size:12px;letter-spacing:.08em}
 .hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 85% 45%,#d9f1fb 0,transparent 54%),linear-gradient(110deg,#fff 32%,#f2f9fd);border-bottom:1px solid var(--line)}
 .eyebrow,.kicker{color:var(--blue);font-size:10px;font-weight:750;letter-spacing:.19em;text-transform:uppercase}
