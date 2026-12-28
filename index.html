@@ -75,6 +75,8 @@ function render(){document.documentElement.lang=lang?'en':'de';document.querySel
 const ic=['M5 6h22v16H5z M12 28h8 M16 22v6 M11 11l-3 3 3 3 M21 11l3 3-3 3','M18 3L7 18h9l-2 11 11-16h-9z','M12 24V7l14-3v17 M12 12l14-3 M12 24c0 3-7 5-7 1s7-5 7-1 M26 21c0 3-7 5-7 1s7-5 7-1'];
 document.querySelectorAll('.symbol').forEach((e,i)=>{e.innerHTML='<svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="'+ic[i]+'"/></svg>'});
 document.getElementById('lang').addEventListener('click',()=>{lang=1-lang;render()});
+const spyLinks=[...document.querySelectorAll('.links a[href^="#"]')];
+if('IntersectionObserver' in window&&spyLinks.length){const io=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;spyLinks.forEach(a=>{if(a.getAttribute('href')==='#'+e.target.id){a.setAttribute('aria-current','true')}else{a.removeAttribute('aria-current')}})})},{rootMargin:'-45% 0px -50% 0px'});document.querySelectorAll('main section[id]').forEach(s=>io.observe(s))}
 render();
 </script>
 <noscript><style>.lang{display:none}</style></noscript>
