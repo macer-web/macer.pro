@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://macer.pro/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://macer.pro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://macer.pro/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://macer.pro/"/>
+  </url>
+  <url>
+    <loc>https://macer.pro/showcase.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://macer.pro/showcase.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://macer.pro/showcase.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://macer.pro/showcase.html"/>
+  </url>
+</urlset>
