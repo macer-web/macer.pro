@@ -58,6 +58,9 @@ function render(){document.documentElement.lang=lang?'en':'de';document.querySel
 document.getElementById('lang').addEventListener('click',()=>{lang=1-lang;render()});
 const chips=[...document.querySelectorAll('.chip')],cards=[...document.querySelectorAll('.qa')];
 const grid=document.getElementById('grid');
+/* Reihenfolge per URL: ohne Parameter kuratiert (Standard), ?order=random
+   mischt bei jedem Aufruf neu, ?order=fixed zeigt 01-20 in Quellreihenfolge.
+   Die Nummern werden auf die Anzeigeposition umgeschrieben. */
 const CURATED=[1,2,12,13,11,3,9,7,10,5,14,4,8,6,15,16,17,18,19,20];
 const mode=new URLSearchParams(location.search).get('order')||'curated';
 const byNum=new Map(cards.map(c=>[parseInt(c.querySelector('.num').textContent,10),c]));
